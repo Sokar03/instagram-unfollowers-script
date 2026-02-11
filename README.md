@@ -3,7 +3,7 @@
 Este script permite comparar tus seguidores y seguidos usando los datos oficiales de Instagram.
 
 📺 Tutorial completo paso a paso aquí:
-👉 https://youtube.com/TU_ENLACE_DEL_VIDEO
+👉 https://youtu.be/eQu3p2I-HF8
 
 ⚠️ Importante: mira el vídeo antes de usar el script o no funcionará correctamente.
 
@@ -21,4 +21,4 @@ Este script permite comparar tus seguidores y seguidos usando los datos oficiale
 ## Cómo usarlo
 
 Todo explicado en el vídeo:
-👉 https://youtube.com/TU_ENLACE_DEL_VIDEO
+👉 https://youtu.be/eQu3p2I-HF8
